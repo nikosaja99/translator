@@ -1,0 +1,22 @@
+const languages = [
+{code:"id",name:"Indonesia"},
+{code:"en",name:"English"},
+{code:"ar",name:"Arabic"},
+{code:"zh",name:"Chinese"},
+{code:"ja",name:"Japanese"},
+{code:"ko",name:"Korean"},
+{code:"fr",name:"French"},
+{code:"de",name:"German"},
+{code:"es",name:"Spanish"},
+{code:"pt",name:"Portuguese"},
+{code:"ru",name:"Russian"},
+{code:"hi",name:"Hindi"},
+{code:"th",name:"Thai"},
+{code:"vi",name:"Vietnamese"},
+{code:"tr",name:"Turkish"},
+{code:"it",name:"Italian"},
+{code:"nl",name:"Dutch"},
+{code:"pl",name:"Polish"},
+{code:"sv",name:"Swedish"},
+{code:"uk",name:"Ukrainian"}
+];
